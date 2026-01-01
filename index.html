@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Weather Dashboard</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🌤 Interactive Weather Dashboard</h1>
+    <p>Search a city to view real-time weather insights</p>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="cityInput" placeholder="Enter city name" />
+    <select id="unitSelect">
+      <option value="metric">Celsius</option>
+      <option value="imperial">Fahrenheit</option>
+    </select>
+    <button onclick="fetchWeather()">Search</button>
+  </section>
+
+  <section class="dashboard">
+    <div id="weatherInfo"></div>
+
+    <canvas id="tempChart"></canvas>
+
+    <button id="toggleView" onclick="toggleView()">Toggle List / Chart View</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
